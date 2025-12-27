@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bus Booking</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script src="firebase.js"></script>  <!-- connect Firebase -->
+<script src="script.js" defer></script> <!-- user JS -->
+</head>
+<body>
+  <h1>Bus Seat Booking</h1>
+  <button id="openBus" class="mainBtn">Open Bus Options</button>
+  <div id="busArea" class="hidden">
+    <button class="busBtn" data-bus="1">Bus 1</button>
+    <button class="busBtn" data-bus="2">Bus 2</button>
+    <button class="busBtn" data-bus="3">Bus 3</button>
+  </div>
+
+  <div id="seatArea"></div>
+
+  <div id="overlay" class="hidden">
+    <div class="modal">
+      <h3>Seat Booking</h3>
+      <p>Bus: <span id="fBus"></span> | Seat: <span id="fSeat"></span></p>
+      <input id="name" placeholder="Name">
+      <input id="dept" placeholder="Dept">
+      <input id="batch" placeholder="Batch">
+      <input id="mobile" placeholder="Mobile">
+      <button id="confirm">Confirm</button>
+      <button id="cancel" class="ghost">Cancel</button>
+    </div>
+  </div>
+
+  <div id="ticket" class="hidden"></div>
+</body>
+</html>
